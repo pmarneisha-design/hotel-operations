@@ -28,13 +28,13 @@ public class Room {
         this.price = price;
         this.numberofBeds = numberofBeds;
     }
-
+//a room is only available if its clean and not occupied
     public boolean isAvailable() {
-        return !occupied + !dirty;
+        return !occupied && !dirty;
     }
+}
 
 
-    }
 /*public boolean checkIn() {
         if (this.occupied)
             this.dirty = false;
